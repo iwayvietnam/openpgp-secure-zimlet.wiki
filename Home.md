@@ -1,4 +1,3 @@
-Welcome to the openpgp-secure-zimlet wiki!
 # OpenPGP Secure Zimlet
  OpenPGP Secure Zimlet - Sign, verify, encrypt, and decrypt email with OpenPGP/MIME for Zimbra
 
