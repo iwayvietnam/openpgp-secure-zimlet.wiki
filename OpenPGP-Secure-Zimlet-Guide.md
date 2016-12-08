@@ -39,3 +39,16 @@
 1. You can download all public keys and save to file by clicking "Export all keys" button.
 1. Your can delete a public key by right click a public on list and choose "Delete"
 ![openpgp-public-key-delete.png](https://raw.githubusercontent.com/nguyennv/openpgp-secure-zimlet/master/docs/openpgp-public-key-delete.png)
+
+### Composing
+1. In "Mail" tab click "New Message". A "Compose" tab will appears.
+1. On toolbar of "Compose" tab. You can choose "Don't Sign", "Sign", "Sign and Encrypt" your message
+![openpgp-compose-select-sign.png](https://raw.githubusercontent.com/nguyennv/openpgp-secure-zimlet/master/docs/openpgp-compose-select-sign.png)
+1. You can sign your message on "Compose" tab like this
+![openpgp-compose-sign.png](https://raw.githubusercontent.com/nguyennv/openpgp-secure-zimlet/master/docs/openpgp-compose-sign.png)
+1. If you don't have your private key, a waring dialog will appears
+![openpgp-compose-sign-warn.png](https://raw.githubusercontent.com/nguyennv/openpgp-secure-zimlet/master/docs/openpgp-compose-sign-warn.png)
+1. You can sign and encrypt your message on "Compose" tab like this
+![openpgp-compose-encrypt.png](https://raw.githubusercontent.com/nguyennv/openpgp-secure-zimlet/master/docs/openpgp-compose-encrypt.png)
+1. If one or more receivers don't have public key, a waring dialog will appears
+![openpgp-compose-encrypt-warn.png](https://raw.githubusercontent.com/nguyennv/openpgp-secure-zimlet/master/docs/openpgp-compose-encrypt-warn.png)
