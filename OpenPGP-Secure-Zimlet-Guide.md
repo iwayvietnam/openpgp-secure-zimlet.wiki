@@ -27,3 +27,13 @@
 1. You can send your public key to someone by clicking "Send public key" button. A new compose window will open for sending your public key.
 ![openpgp-public-key-send.png](https://raw.githubusercontent.com/nguyennv/openpgp-secure-zimlet/master/docs/openpgp-public-key-send.png)
 1. You can save your private key to a file by clicking "Export key" button.
+
+### Manage public keys
+1. Open your Preferences in Zimbra.
+1. Navigate to "OpenPGP Security" you will see "Public keys" Section
+![openpgp-public-key-list.png](https://raw.githubusercontent.com/nguyennv/openpgp-secure-zimlet/master/docs/openpgp-public-key-list.png)
+1. You can lookup someone's public key on key server by clicking "Key server lookup" button.
+![openpgp-public-key-lookup.png](https://raw.githubusercontent.com/nguyennv/openpgp-secure-zimlet/master/docs/openpgp-public-key-lookup.png)
+1. You can add armored public keys by clicking "Add public key" button.
+![openpgp-public-key-add.png](https://raw.githubusercontent.com/nguyennv/openpgp-secure-zimlet/master/docs/openpgp-public-key-add.png)
+1. You can download all public keys and save to file by clicking "Export all keys" button.
