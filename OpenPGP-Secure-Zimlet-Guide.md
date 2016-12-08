@@ -37,3 +37,5 @@
 1. You can add armored public keys by clicking "Add public key" button.
 ![openpgp-public-key-add.png](https://raw.githubusercontent.com/nguyennv/openpgp-secure-zimlet/master/docs/openpgp-public-key-add.png)
 1. You can download all public keys and save to file by clicking "Export all keys" button.
+1. Your can delete a public key by right click a public on list and choose "Delete"
+![openpgp-public-key-delete.png](https://raw.githubusercontent.com/nguyennv/openpgp-secure-zimlet/master/docs/openpgp-public-key-delete.png)
