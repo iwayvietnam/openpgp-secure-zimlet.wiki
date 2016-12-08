@@ -52,3 +52,9 @@
 ![openpgp-compose-encrypt.png](https://raw.githubusercontent.com/nguyennv/openpgp-secure-zimlet/master/docs/openpgp-compose-encrypt.png)
 1. If one or more receivers don't have public key, a waring dialog will appears
 ![openpgp-compose-encrypt-warn.png](https://raw.githubusercontent.com/nguyennv/openpgp-secure-zimlet/master/docs/openpgp-compose-encrypt-warn.png)
+
+### Reading signed/encrypted messages
+1. Reading signed message
+![openpgp-read-inline-signed-message.png](https://raw.githubusercontent.com/nguyennv/openpgp-secure-zimlet/master/docs/openpgp-read-inline-signed-message.png)
+1. Reading encrypted message
+![openpgp-read-inline-ecrypted-message.png](https://raw.githubusercontent.com/nguyennv/openpgp-secure-zimlet/master/docs/openpgp-read-inline-ecrypted-message.png)
