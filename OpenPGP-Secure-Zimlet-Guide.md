@@ -23,3 +23,7 @@
 ![openpgp-keypair-genarate.png](https://raw.githubusercontent.com/nguyennv/openpgp-secure-zimlet/master/docs/openpgp-keypair-genarate.png)
 1. After click "Ok" button. Your key pair is generated and "Key pair" Section will look like this
 ![openpgp-keypair-config.png](https://raw.githubusercontent.com/nguyennv/openpgp-secure-zimlet/master/docs/openpgp-keypair-config.png)
+1. You can submit your public key to pgp key server by clicking "Submit to Key server" button.
+1. You can send your public key to someone by clicking "Send public key" button. A new compose window will open for sending your public key.
+![openpgp-public-key-send.png](https://raw.githubusercontent.com/nguyennv/openpgp-secure-zimlet/master/docs/openpgp-public-key-send.png)
+1. You can save your private key to a file by clicking "Export key" button.
