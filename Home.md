@@ -23,7 +23,7 @@ Bugs and feedback: https://github.com/iwayvietnam/openpgp-secure-zimlet/issues
     [root@zimbra ~]# zmmailboxdctl restart
 
 ### Install from YUM
-[Installing from Copr repository using YUM](Installing-from-Copr-repository-using-YUM)
+[Installing from Copr repository using YUM](Installing-from-YUM)
 
 ## Supported environments
 This zimlet has been tested with Zimbra Collaboration Open Source Edition 8.6 and 8.7. This zimlet is not available for use in Zimbra Desktop.
